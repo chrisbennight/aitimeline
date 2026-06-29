@@ -1,0 +1,7 @@
+# Rendering: cairosvg rasterizes the generated SVG to PNG.
+#   Needs the native cairo library at runtime:  macOS: `brew install cairo`
+#   (Debian/Ubuntu: `apt-get install libcairo2`).
+cairosvg>=2.7
+# fonttools outlines text glyphs to vector paths (so weights + the U+2192
+# arrow render faithfully, independent of the SVG renderer's font support).
+fonttools>=4.50

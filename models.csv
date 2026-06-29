@@ -1,0 +1,8 @@
+model,model_type,classification,approval_level,approval_b_target,approval_c_target,labs_start,prod_start,deprecation_date,ad_available,jw_available
+Atlas-7,Self-hosted,Mission,C,,,2026-02,2026-05,2027-04,2026-03,2026-02
+Kestrel,Self-hosted,Mission,B,,2026-07,,2026-01,2027-01,2026-01,2026-01
+Sable,Cloud,Mission,A,,,2026-03,,2026-06,2026-03,2026-03
+Orion-LM,Cloud,Commercial,A,2026-08,2026-12,2026-04,2026-07,,2026-04,2026-09
+Vesta-3,Self-hosted,Mission,A,2026-11,2027-02,2026-09,2026-12,,2026-11,2026-09
+Meridian-2,Cloud,Commercial,A,2027-01,2027-04,,2026-11,,2026-11,
+Lumen-X,Self-hosted,Mission,A,,,2027-02,,,2027-02,2027-02
